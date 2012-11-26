@@ -16,4 +16,5 @@ This page summarizes clinical workflows that are (should be) supported by the Sl
 1. Use **Tracked ultrasound snaphots** module to create snapshots.
 1. Use **Data** or **Models** modules to rename/delete snapshots.
 
-## Record tracked tool trajectories for offline motion analysis.
+### Record tracked tool trajectories for offline motion analysis.
+1. Use **Transform Recorder** module to record trajectories and save them to XML files.
