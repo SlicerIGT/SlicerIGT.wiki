@@ -1,8 +1,8 @@
 This page summarizes clinical workflows that are (should be) supported by the SlicerIGT extensions.
 
 ## Tracked needle navigation using CT/MRI ("Reference-to-RAS registration").
-1. Import CT/MRI volume to Slicer.
-1. Define fiducial points on CT/MRI (RASFiducials).
+1. Import CT/MRI volume to Slicer using **DICOM Import** module.
+1. Define fiducial points on CT/MRI (RASFiducials) using **Annotations** module and Annotations mouse tool.
 1. Define fiducial points in tracking reference coordinate system (ReferenceFiducials) using **Collect Fiducials** module.
 1. Comput ReferenceToRAS registration transform using **Fiducial Registration** module.
 1. Apply ReferenceToRAS transform in tracking system, or in the transform hierarchy of Slicer.
