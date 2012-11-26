@@ -10,3 +10,5 @@ This page summarizes clinical workflows that are (should be) supported by the Sl
 ## Real-time tracked ultrasound fusion with preoperative CT/MRI.
 1. _Perform Reference-to-RAS registration._
 1. Use **Volume Reslice Driver** module for real-time tracking of US image.
+
+## Record tracked tool trajectories for offline motion analysis.
