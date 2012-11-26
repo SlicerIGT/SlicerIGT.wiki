@@ -18,3 +18,4 @@ This page summarizes clinical workflows that are (should be) supported by the Sl
 
 ### Record tracked tool trajectories for offline motion analysis.
 1. Use **Transform Recorder** module to record trajectories and save them to XML files.
+1. Use **Perk Evaluator** module to replay trajectories and compute motion economy metrics.
