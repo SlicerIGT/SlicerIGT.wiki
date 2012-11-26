@@ -5,7 +5,7 @@ This page summarizes clinical workflows that are (should be) supported by the Sl
 1. Define fiducial points on CT/MRI (RASFiducials) using **Annotations** module and Annotations mouse tool.
 1. Define fiducial points in tracking reference coordinate system (ReferenceFiducials) using **Collect Fiducials** module.
 1. Comput ReferenceToRAS registration transform using **Fiducial Registration** module.
-1. Apply ReferenceToRAS transform in tracking system, or in the transform hierarchy of Slicer.
+1. Apply ReferenceToRAS transform in tracker interface software, or in the transform hierarchy of Slicer.
 
 ## Real-time tracked ultrasound fusion with preoperative CT/MRI.
 1. Perform Reference-to-RAS registration.
