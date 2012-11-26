@@ -8,5 +8,5 @@ This page summarizes clinical workflows that are (should be) supported by the Sl
 1. Apply ReferenceToRAS transform in tracker interface software, or in the transform hierarchy of Slicer.
 
 ## Real-time tracked ultrasound fusion with preoperative CT/MRI.
-1. Perform Reference-to-RAS registration.
+1. _Perform Reference-to-RAS registration._
 1. Use **Volume Reslice Driver** module for real-time tracking of US image.
