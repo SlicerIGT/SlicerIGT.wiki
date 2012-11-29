@@ -9,6 +9,7 @@ This page summarizes clinical workflows that are (should be) supported by the Sl
 
 ### Real-time tracked ultrasound fusion with preoperative CT/MRI ("Live ultrasound display").
 1. Perform _Reference-to-RAS registration_.
+1. Apply Reference-to-RAS in ultrasound tracking so ultrasound images are received in Slicer in RAS.
 1. Use **Volume Reslice Driver** module for real-time tracking of US image.
 
 ### Use tracke ultrasound snapshots for needle navigation.
