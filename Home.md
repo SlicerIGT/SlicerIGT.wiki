@@ -5,3 +5,5 @@ Tutorials
 
 [Driving Clinical Workflows](wiki/Driving-Clinical-Workflows)
 
+[Developers Guide](wiki/Developers-Guide)
+
