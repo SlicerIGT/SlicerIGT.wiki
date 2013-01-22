@@ -1,18 +1,19 @@
+Follow this guide to set up your development environment.
 
-# 1 Prerequisites
+# Prerequisites
 
 ## Windows
 * 64-bit Windows 7 (and higher) OS
 * Visual Studio 2008 Professional with custom option: "X64 Compilers and Tools". Other compilers may be used, but are not supported.
 
-# 2 Build QT
+# Build QT
 
 ## Windows
 * 64-bit package is not available. Need to build QT on own machine.
 * Follow instructions from here: http://www.slicer.org/slicerWiki/index.php/Documentation/4.2/Developers/Build_Instructions/Prerequisites/Qt
 * Debug and Release mode QT builds to be done in separate folders, starting from source code.
 
-# 3 Build Slicer
+# Build Slicer
 * Follow instructions on Slicer website.
 
 ## Windows
