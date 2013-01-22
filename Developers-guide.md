@@ -1,4 +1,4 @@
-something
+
 # 1 Prerequisites
 
 ## Windows
