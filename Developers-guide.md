@@ -13,6 +13,8 @@
 
 # Build Slicer
 * Follow instructions on Slicer website.
+
+## Windows
 * Suggestion: create one source folder and two separate build folders for Debug and Release.
 # Other useful information
 
