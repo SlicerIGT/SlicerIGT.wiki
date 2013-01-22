@@ -3,12 +3,9 @@ Follow instructions on Slicer website to build Slicer. This page contains only s
 
 # Windows
 
-## Prerequisites
-* 64-bit Windows 7 (and higher) OS
-* Visual Studio 2008 Professional with custom option: "X64 Compilers and Tools". Other compilers may be used, but are not supported.
-
-## Build QT and Slicer
-* 64-bit package is not available. Need to build QT on own machine.
+* Supported OS: 64-bit Windows 7 (and higher)
+* Supported compiler: Visual Studio 2008 Professional with custom option: "X64 Compilers and Tools". Other compilers may be used, but are not supported.
+* Qt 64-bit package is not available. Need to build QT on own machine.
 * Debug and Release mode QT builds to be done in separate folders, starting from source code.
 * When building Slicer, create one source folder and two separate build folders for Debug and Release.
 
