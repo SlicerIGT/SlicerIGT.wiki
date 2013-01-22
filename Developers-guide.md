@@ -1,8 +1,9 @@
 Follow this guide to set up your development environment.
 Follow instructions on Slicer website to build Slicer. This page contains only suggestions specific to the SlicerIGT group.
 
-# Windows
+# Notes for building Slicer
 
+## Windows
 * Supported OS: 64-bit Windows 7 (and higher)
 * Supported compiler: Visual Studio 2008 Professional with custom option: "X64 Compilers and Tools". Other compilers may be used, but are not supported.
 * Qt 64-bit package is not available. Need to build QT on own machine.
