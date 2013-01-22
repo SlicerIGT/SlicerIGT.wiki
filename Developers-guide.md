@@ -11,7 +11,7 @@
 * Follow instructions from here: http://www.slicer.org/slicerWiki/index.php/Documentation/4.2/Developers/Build_Instructions/Prerequisites/Qt
 * Debug and Release mode QT builds to be done in separate folders, starting from source code.
 
-# Useful information
+# Other useful information
 
 ### Slow start-up in Visual Studio Debug mode
 It took me about 30 seconds for Visual Studio to start PlusServer in debug mode.
