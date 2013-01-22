@@ -1,5 +1,5 @@
-Follow this guide to set up your development environment.
-Follow instructions on Slicer website to build Slicer. This page contains only suggestions specific to the SlicerIGT group.
+* Follow this guide to set up your development environment.
+* Follow instructions on Slicer website to build Slicer. This page contains only suggestions specific to the SlicerIGT group.
 
 # Notes for building Slicer
 
