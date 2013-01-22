@@ -7,7 +7,7 @@ Follow this guide to set up your development environment.
 * Visual Studio 2008 Professional with custom option: "X64 Compilers and Tools". Other compilers may be used, but are not supported.
 
 # Build QT and Slicer
-* Follow instructions on Slicer website.
+* Follow instructions on Slicer website. This page contains only suggestions specific to Slicer IGT.
 
 ## Windows
 * 64-bit package is not available. Need to build QT on own machine.
