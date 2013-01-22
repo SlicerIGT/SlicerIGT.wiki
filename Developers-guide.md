@@ -11,6 +11,9 @@
 * Follow instructions from here: http://www.slicer.org/slicerWiki/index.php/Documentation/4.2/Developers/Build_Instructions/Prerequisites/Qt
 * Debug and Release mode QT builds to be done in separate folders, starting from source code.
 
+# Build Slicer
+* Follow instructions on Slicer website.
+* Suggestion: create one source folder and two separate build folders for Debug and Release.
 # Other useful information
 
 ### Slow start-up in Visual Studio Debug mode
