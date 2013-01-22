@@ -18,6 +18,7 @@
 * Create separate folders for build methods (e.g. SlicerIGT-Debug and SlicerIGT-Release) outside the source folder (SlicerIGT).
 * Before configure in CMake, add an entry named "Slicer_DIR", type PATH, value set to the Slicer-build folder of the corresponding Slicer build (in Release or Debug folder of your Slicer build).
 * After you generate the project with CMake, build ALL_BUILD in the SlicerIGT solution. This will clone the source code for all modules and compile them.
+* To make your built modules show up in Slicer, open "Edit / Application settings / Modules" and add the respective SlicerIGT build folder to the additional module paths. E.g. in Debug mode .../SlicerIGT-Debug/lib
 
 # Other useful information
 ### Slow start-up in Visual Studio Debug mode
