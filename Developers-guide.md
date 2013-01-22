@@ -12,6 +12,10 @@
 
 # Build SlicerIGT extension
 
+## Windows
+* SlicerIGT has a superbuild. It downloads source code folders and compiles modules in "compile-time".
+* Clone this repository (SlicerIGT/SlicerIGT)
+* Before configure in CMake, add an entry named "Slicer_DIR", type PATH, value set to the Slicer-build folder of the corresponding Slicer build (in Release or Debug folder of your Slicer build).
 
 # Other useful information
 ### Slow start-up in Visual Studio Debug mode
