@@ -7,3 +7,4 @@ Tutorials
 
 [Developers Guide](wiki/Developers-Guide)
 
+[Link to users' website](http://slicerigt.github.com/)
