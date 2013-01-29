@@ -1,7 +1,7 @@
 **If you use SlicerIGT modules in your work, please cite at least one of these publications**
 
 1. Ungi T, Abolmaesumi P, Jalal R,Welch M, Ayukawa I, Nagpal S, Lasso A, Jaeger M, Borschneck DP, Fichtinger G, Mousavi P. Spinal Needle Navigation by TrackedUltrasound Snapshots. IEEE Trans BiomedEng. 2012 Oct;59(10):2766-72.
-1. Ungi T, Sargent D, Moult E, Lasso A,Pinter C, McGraw RC, Fichtinger G. Perk Tutor: An open-sourcetraining platform for ultrasound-guided needle insertions. IEEE Trans Biomed Eng. (In press)
+1. Ungi T, Sargent D, Moult E, Lasso A,Pinter C, McGraw RC, Fichtinger G. Perk Tutor: An open-sourcetraining platform for ultrasound-guided needle insertions. IEEE Trans Biomed Eng. 2012 Dec;59(12):3475-81.
 
 **Other publications using SlicerIGT**
 
