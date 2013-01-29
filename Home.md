@@ -7,6 +7,8 @@ Planned tutorials
 
 [Driving Clinical Workflows](wiki/Driving-Clinical-Workflows)
 
+[Publications Guide](wiki/Publications-Guide)
+
 [Developers Guide](wiki/Developers-Guide)
 
 [Link to users' website](http://slicerigt.github.com/)
