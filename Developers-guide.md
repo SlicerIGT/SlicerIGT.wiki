@@ -1,5 +1,6 @@
 * Follow this guide to set up your development environment.
 * Follow instructions on Slicer website to build Slicer. This page contains only suggestions specific to the SlicerIGT group.
+* To contribute to SlicerIGT modules, fork the module you wish to develop. Perform any modifications you wish and simply make a pull request and we will review your changes!
 
 # Notes for building Slicer
 
