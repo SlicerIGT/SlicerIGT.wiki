@@ -1,22 +1,21 @@
-
-# Modules Included in SlicerIGT Package
-## Collect Fiducials
+## Modules Included in SlicerIGT Package
+### Collect Fiducials
 * Contributors:
 * Features:
 
-## Create Models
+### Create Models
 * Contributors:
 * Features:
 
-## Ultrasound Snapshot
+### Ultrasound Snapshot
 * Contributors:
 * Features:
 
-## Volume Reslice Driver
+### Volume Reslice Driver
 * Contributors:
 * Features:
 
-# Modules Under Testing
+## Modules Under Testing
 
 * Contributors:
 * Features:
