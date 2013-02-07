@@ -21,7 +21,7 @@
  * The linear transform can be imported from a linear transform node or image header.
  * Allow controlling 3 planes (red, yellow and green) independently.
 
-## Under Testing
+## Testing
 
 * Contributors:
 * Features:
