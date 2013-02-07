@@ -1,13 +1,13 @@
 ## Active
-### Collect Fiducials
+### [Collect Fiducials](https://github.com/SlicerIGT/CollectFiducials)
 * Contributors:
 * Features:
 
-### Create Models
+### [Create Models](https://github.com/SlicerIGT/CreateModels)
 * Contributors:
 * Features:
 
-### Ultrasound Snapshot
+### [Ultrasound Snapshot](https://github.com/SlicerIGT/UltrasoundSnapshots)
 * Contributors:
 * Features:
 
@@ -21,7 +21,7 @@
  * The linear transform can be imported from a linear transform node or image header.
  * Allow controlling 3 planes (red, yellow and green) independently.
 
-## Testing
+## Under Test
 
 * Contributors:
 * Features:
