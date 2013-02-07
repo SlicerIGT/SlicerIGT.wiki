@@ -20,9 +20,13 @@
 * Features:
  * Reslice images by planes parallel/perpendicular to a line defined by a linear transform.
  * The linear transform can be imported from a linear transform node or image header.
- * Allow controlling 3 planes (red, yellow and green) independently.
+ * Control 3 planes (red, yellow and green) independently.
 
 ## Under Test
 
+### [Point-Based Patient Registration](https://github.com/SlicerIGT/PointBasedPatientRegistration)
 * Contributors:
+ * Junichi Tokuda (BWH)
 * Features:
+ * Assist the user to collect points using a tracking device
+ * Perform point-to-point registration
