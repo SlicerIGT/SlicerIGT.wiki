@@ -12,6 +12,7 @@
 * Features:
 
 ### [Volume Reslice Driver](https://github.com/SlicerIGT/VolumeResliceDriver)
+* [Documentation at slicer.org](http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/VolumeResliceDriver)
 * Contributors:
  * Junichi Tokuda (BWH)
  * Tamas Ungi (Queen's University)
