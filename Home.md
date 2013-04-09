@@ -8,7 +8,7 @@ Tutorials
 **Looking for a SlicerIGT mailing list?**
 Instead of using a mailing list we ask you to open an issue, since it’s easier for us to track the request.
 An issue doesn’t need to be about a bug, it could be:
-* a feature request (I want to do x or y with dancer)
+* a feature request (I want to do x or y with SlicerIGT)
 * something that need to be refactored
 * an issue reported by an user that need feedback from the developers
 
