@@ -6,7 +6,7 @@ Tutorials
 * [Tracked ultrasound](wiki/Tracked-ultrasound-tutorial)
 
 **Looking for a SlicerIGT mailing list?**
-Instead of using a mailing list we ask to open an issue, since it’s easier for us to track the request.
+Instead of using a mailing list we ask you to open an issue, since it’s easier for us to track the request.
 An issue doesn’t need to be about a bug, it could be:
 * a feature request (I want to do x or y with dancer)
 * something that need to be refactored
