@@ -22,6 +22,8 @@
 * To make your built modules show up in Slicer, open "Edit / Application settings / Modules" and add the respective SlicerIGT build folder to the additional module paths. E.g. in Debug mode .../SlicerIGT-Debug/lib
 
 # Other useful information
+### How to make SlicerIGT modules appear in my Slicer after they are successfully built?
+Add the output binary folder of SlicerIGT to the additional module search paths in Slicer. Edit/Application settings/Modules/Additional module paths. Add the folder here that contains the module dll files, e.g. SlicerIGT\Debug\inner-build\lib\Slicer-4.2\qt-loadable-modules\Debug\
 ### Slow start-up in Visual Studio Debug mode
 It took me about 30 seconds for Visual Studio to start PlusServer in debug mode.
 I searched on the web and found (http://stackoverflow.com/questions/589338/slow-debugging-issue-in-visual-studio) that I should delete the .suo and .ncb file to resolve this. I removed these files and now the application starts in debug mode immediately.
