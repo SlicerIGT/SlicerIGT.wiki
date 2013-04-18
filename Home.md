@@ -20,4 +20,4 @@ An issue doesn’t need to be about a bug, it could be:
 
 [Developers guide](wiki/Developers-Guide)
 
-[Link to users' website](http://slicerigt.github.com/)
+[SlicerIGT overview](http://slicerigt.github.com/)
