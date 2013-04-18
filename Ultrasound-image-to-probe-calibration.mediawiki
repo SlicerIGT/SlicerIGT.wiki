@@ -1,9 +1,11 @@
-The goal of ultrasound image to probe calibration is to determine the transformation matrix between the coordinate system of the ultrasound image and the coordinate system of the pose marker attached on the ultrasound probe. The calibration can be performed using the [http://www.plustoolkit.org Plus toolkit].
+The goal of ultrasound image to probe calibration is to determine the Image-To-Probe transformation matrix (transform between the coordinate system of the ultrasound image and the coordinate system of the pose marker attached on the ultrasound probe). The calibration can be performed using the [http://www.plustoolkit.org Plus toolkit] with either of the methods described below.
 
 =Calibration using a printed multi-N-wire phantom=
-See description at https://www.assembla.com/spaces/plus/wiki/System_calibration
+This method is fully automatic, but requires a 3D-printed calibration phantom. Instructions for obtaining the phantom and performing the calibration steps are described here: https://www.assembla.com/spaces/plus/wiki/System_calibration
 
 =Calibration using a calibrated stylus=
+This calibration method only requires a calibrated stylus (any long linear object with a sharp tip, with a pose tracking marker attached).
+
 This is a video tutorial on how you can use SlicerIGT to compute the Image-To-Probe transform ("probe calibration"): http://www.youtube.com/watch?v=85SCx1Tm11Y"
 
 ==Plus: Device set config file setup==
