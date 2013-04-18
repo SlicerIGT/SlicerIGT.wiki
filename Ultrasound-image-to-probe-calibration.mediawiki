@@ -1,0 +1,37 @@
+The goal of ultrasound image to probe calibration is to determine the transformation matrix between the coordinate system of the ultrasound image and the coordinate system of the pose marker attached on the ultrasound probe. The calibration can be performed using the [http://www.plustoolkit.org Plus toolkit].
+
+=Calibration using a printed multi-N-wire phantom=
+See description at https://www.assembla.com/spaces/plus/wiki/System_calibration
+
+=Calibration using a calibrated stylus=
+This is a video tutorial on how you can use SlicerIGT to compute the Image-To-Probe transform ("probe calibration"): http://www.youtube.com/watch?v=85SCx1Tm11Y"
+
+==Plus: Device set config file setup==
+* Tools: Probe, Reference (optional), Stylus
+* SoundVelocity="1490" (if available, e.g., on Ultrasonix)
+* PlusOpenIGTLinkServer: TransformNames Transform Name="StylusTipToProbe"; ImageNames Image Name="Image" EmbeddedTransformToFrame="Probe"
+* CoordinateDefinitions Transform From="Image" To="Probe" = identity, StylusTip to Stylus
+==3D Slicer: Scene setup and registration==
+* OpenIGTLink IF, create connection, client, activate: Image_Probe, StylusTipToProbe; enable visualization of StylusTipToProbe, Image_Probe image in red slice
+* VolumeResliceDriver: red, Image_Probe, show in 3D viewer, switch to 3D only
+* Update the window width/level</li><li>Two fiducial lists: ImageFids, ProbeFids
+* Fix the needle to the bucket, acquire points at 4 corners of the image
+** Freeze the image on the US system =&gt; it freezes the tranforms as well. If freeze function is not available (e.g., framegrabber) then the probe have to be kept in the same position while marking the two points
+** ImageFids: mark a fiducial point on the image slice
+** ProbeFids: collect fiducials, StylusToProbe, Record&nbsp;
+* FiducialRegistration:: compute image to probe transform
+** Fixed: ProbeFids
+** Moving: ImageFids
+** Save transform: ImageToProbe
+** Similarity
+* Save with MRML scene
+
+==Plus: Device set config file update==
+* Retrieve the matrix fom the MRML file: ImageToProbe
+* Update the Image to Probe matrix with the matrix retrieved from the MRML file
+* Define a Reference to Ras matrix
+* PlusOpenIGTLinkServer: TransformNames Transform Name="ProbeToRas" and "StylusTipToRas"; ImageNames Image Name="Image" EmbeddedTransformToFrame="Ras"
+
+==3D Slicer: Visualization of the US image in correct position==
+* OpenIGTLinkIF: visualize StylusTipToRas tool, Image_Ras image in red
+* VolumeResliceDriver: show Image_Ras
