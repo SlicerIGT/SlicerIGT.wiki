@@ -13,7 +13,7 @@
 SlicerIGT has a superbuild. It downloads source code folders and compiles modules in "compile-time".
 
 ## Windows
-* Clone this repository: https://github.com/SlicerIGT/SlicerIGT.git
+* Clone this repository on your local computer: https://github.com/SlicerIGT/SlicerIGT.git
 * Create separate folders for build methods (e.g. Debug and Release) outside the source folder (e.g. SlicerIGT).
 * Before you configure the build by CMake, add an entry in CMake named **Slicer_DIR**, type PATH, value set to the **Slicer-build** folder of the corresponding Slicer build (in Release or Debug folder of your Slicer build).
 * Generate the project with CMake, and build the **ALL_BUILD** project in the SlicerIGT solution.
