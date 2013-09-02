@@ -1,9 +1,9 @@
 * Follow this guide to set up your development environment.
 * We assume that you have build 3D Slicer according to the instructions on http://www.slicer.org
 * To contribute to SlicerIGT modules
-**Fork the module you wish to develop
-**Perform any modifications you wish on the source code
-**Make a pull request and we will review your changes
+*** Fork the module you wish to develop
+*** 1. Perform any modifications you wish on the source code
+*** Make a pull request and we will review your changes
 
 # Notes for building Slicer
 
