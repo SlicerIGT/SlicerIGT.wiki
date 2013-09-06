@@ -4,10 +4,14 @@ This workflow can be used among other procedures for:
 * CT/MRI-guided biopsy in various organs
 * CT/MRI-guided tissue ablation
 
-To show flexibility, we use two computers in this tutorial, the "tracker PC" and the "Slicer PC". Most hardware manufacturers only provide drivers for Windows operating system, therefore the tracker PC is with Windows OS. The two computers can of course be the same, and OpenIGTLink communication can be on localhost address.
+To show flexibility, we assume two computers in this tutorial, the "tracker PC" and the "Slicer PC". The two computers can of course be the same, when OpenIGTLink communication is on localhost address. Most manufacturers only provide tracker drivers for Windows operating system, therefore the tracker PC is with Windows OS. 
 
-Install the tracker driver on the tracker PC.
+**Step 1. Install the tracker driver on the tracker PC.**
 
-Download and install PLUS on the tracker PC: https://www.assembla.com/spaces/plus/wiki/Downloads
+**Step 2. Download and install PLUS on the tracker PC.**
+You can download a pre-compiled PLUS package from this address: https://www.assembla.com/spaces/plus/wiki/Downloads
 
-Create a PLUS config file for your specific hardware setup. In this example we use a reference position sensor and a needle position sensor.
+**Create a PLUS config file for your specific hardware setup.**
+* Define a Device of the Ascension3DG type with two Tools with ID "Reference" and "Needle".
+* Add a ''PlusOpenIGTLinkServer'' to the config file and set up the following transforms to be sent: NeedleTipToReference and NeedleTipToRAS.
+* Add the following transformations to the ''CoordinateDefinitions'' part of the config file: NeedleTipToNeedle and ReferenceToRAS.
