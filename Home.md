@@ -1,6 +1,7 @@
 This Wiki is for developers working with the SlicerIGT extension.
 
 ### Looking for a SlicerIGT mailing list?
+
 Instead of using a mailing list we ask you to open an issue, since it’s easier for us to track the request.
 An issue doesn’t need to be about a bug, it could be:
 * a feature request (I want to do x or y with SlicerIGT)
@@ -8,10 +9,12 @@ An issue doesn’t need to be about a bug, it could be:
 * an issue reported by an user that need feedback from the developers
 
 ### Tutorials
-* [Tracking basics](wiki/Tracking-basics)
-* [CT/MRI-guided needle intervention](wiki/Simple-needle-navigation)
-* Reference-to-RAS registration ("patient registration")
-* [Tracked ultrasound](wiki/Tracked-ultrasound-tutorial)
+
+We recommend that you follow all tutorials in order.
+
+* [Step 1. Tracking basics](wiki/Tracking-basics)
+* [Step 2. CT/MRI-guided needle intervention](wiki/Simple-needle-navigation)
+* Only if you have an ultrasound machine: [Tracked ultrasound](wiki/Tracked-ultrasound-tutorial)
 
 [List of modules](wiki/List-of-Modules)
 
