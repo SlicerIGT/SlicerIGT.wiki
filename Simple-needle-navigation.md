@@ -13,5 +13,5 @@ You can download a pre-compiled PLUS package from this address: https://www.asse
 
 **Create a PLUS config file for your specific hardware setup.**
 * Define a Device of the Ascension3DG type with two Tools with ID "Reference" and "Needle".
-* Add a ''PlusOpenIGTLinkServer'' to the config file and set up the following transforms to be sent: NeedleTipToReference and NeedleTipToRAS.
-* Add the following transformations to the ''CoordinateDefinitions'' part of the config file: NeedleTipToNeedle and ReferenceToRAS.
+* Add a _PlusOpenIGTLinkServer_ to the config file and set up the following transforms to be sent: NeedleTipToReference and NeedleTipToRAS.
+* Add the following transformations to the _CoordinateDefinitions_ part of the config file: NeedleTipToNeedle and ReferenceToRAS.
