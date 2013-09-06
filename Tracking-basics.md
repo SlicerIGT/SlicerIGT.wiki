@@ -3,8 +3,13 @@ With little modifications the same method can be used for all hardware that PLUS
 
 To show flexibility, we use two computers in this tutorial, the "tracker PC" and the "Slicer PC". Most hardware manufacturers only provide drivers for Windows operating system, therefore the tracker PC is with Windows OS. The two computers can of course be the same, and OpenIGTLink communication can be on localhost address.
 
-Install the tracker driver on the tracker PC.
+**Step 1. Install the tracker driver on the tracker PC.**
 
-Download and install PLUS on the tracker PC: https://www.assembla.com/spaces/plus/wiki/Downloads
+**Step 2. Download and install PLUS on the tracker PC.**
 
-Create a PLUS config file for your specific hardware setup. In this example we use a reference position sensor and a needle position sensor.
+You can download a pre-compiled PLUS package from this address: https://www.assembla.com/spaces/plus/wiki/Downloads
+
+**Step 3. Create a PLUS config file for your specific hardware setup.**
+
+There are many examples for config files in the PLUS source code repository:
+https://www.assembla.com/code/plus/subversion/nodes/2963/trunk/PlusLib/data/ConfigFiles
