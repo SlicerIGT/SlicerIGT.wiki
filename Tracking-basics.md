@@ -13,3 +13,8 @@ You can download a pre-compiled PLUS package from this address: https://www.asse
 
 There are many examples for config files in the PLUS source code repository:
 https://www.assembla.com/code/plus/subversion/nodes/2963/trunk/PlusLib/data/ConfigFiles
+
+**Step 4. Install 3D Slicer and the SlicerIGT extension.**
+
+* Install and run 3D Slicer on the Slicer PC.
+* Install the SlicerIGT extension from the extension manager of 3D Slicer.
