@@ -12,6 +12,7 @@ An issue doesn’t need to be about a bug, it could be:
 
 We recommend that you follow all tutorials in order.
 
+* Background: [Notation of coordinate transformations](wiki/Coordinate-transformations)
 * [Step 1. Tracking basics](wiki/Tracking-basics)
 * [Step 2. CT/MRI-guided needle intervention](wiki/Simple-needle-navigation)
 * Only if you have an ultrasound machine: [Tracked ultrasound](wiki/Tracked-ultrasound-tutorial)
