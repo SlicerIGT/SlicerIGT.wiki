@@ -1,6 +1,6 @@
 This Wiki is for developers working with the SlicerIGT extension.
 
-Tutorials
+### Tutorials
 * [Tracking basics](wiki/Tracking-basics)
 * [CT/MRI-guided needle intervention](wiki/Simple-needle-navigation)
 * Reference-to-RAS registration ("patient registration")
