@@ -1,5 +1,3 @@
-This example shows how to use an Ascension trakSTAR tracker for needle navigation in 3D Slicer. With little modifications the same method can be used for all hardware that PLUS supports.
-
 This workflow can be used among other procedures for:
 * CT/MRI-guided biopsy in various organs
 * CT/MRI-guided tissue ablation
