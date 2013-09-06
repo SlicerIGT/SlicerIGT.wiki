@@ -11,7 +11,7 @@ To show flexibility, we assume two computers in this tutorial, the "tracker PC" 
 **Step 2. Download and install PLUS on the tracker PC.**
 You can download a pre-compiled PLUS package from this address: https://www.assembla.com/spaces/plus/wiki/Downloads
 
-**Create a PLUS config file for your specific hardware setup.**
+**Step 3. Create a PLUS config file for your specific hardware setup.**
 * Define a Device of the Ascension3DG type with two Tools with ID "Reference" and "Needle".
 * Add a _PlusOpenIGTLinkServer_ to the config file and set up the following transforms to be sent: NeedleTipToReference and NeedleTipToRAS.
 * Add the following transformations to the _CoordinateDefinitions_ part of the config file: NeedleTipToNeedle and ReferenceToRAS.
