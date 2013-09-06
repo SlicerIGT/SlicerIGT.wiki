@@ -1,7 +1,7 @@
 This Wiki is for developers working with the SlicerIGT extension.
 
 Tutorials
-* Tracking basics
+* [Tracking basics](wiki/Tracking-basics)
 * Reference-to-RAS registration ("patient registration")
 * [Tracked ultrasound](wiki/Tracked-ultrasound-tutorial)
 
