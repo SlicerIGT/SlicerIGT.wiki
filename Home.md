@@ -17,8 +17,6 @@ We recommend that you follow all tutorials in order.
 * [Step 2. CT/MRI-guided needle intervention](wiki/Simple-needle-navigation)
 * Only if you have an ultrasound machine: [Tracked ultrasound](wiki/Tracked-ultrasound-tutorial)
 
-[List of modules](wiki/List-of-Modules)
-
 [Driving clinical workflows](wiki/Driving-Clinical-Workflows)
 
 [Publications guide](wiki/Publications-Guide)
