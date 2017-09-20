@@ -1,7 +1,4 @@
-The Slicer extension, currently named PostureAssessmentToolkit, used for scoliosis assessment with ultrasound methods, is described on this page. For more details about the use of particular modules, see their respective wiki pages.
-
-# Table of contents
-
+The Slicer extension, currently named PostureAssessmentToolkit, used for scoliosis assessment with ultrasound methods, is described on this page. 
 
 ## Overview
 PostureAssessmentToolkit is being developed to provide clinicians with a means of quantifying and classifying postural attributes such as the Cobb angle, plumb-line deviations, or scoliosis classifications. The extension is intended to use various forms of ultrasound data for assessment.
